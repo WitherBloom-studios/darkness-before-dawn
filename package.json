@@ -1,0 +1,12 @@
+{
+  "name": "darkness-before-dawn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two-player co-op dark fantasy roguelike: game page and online server",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
